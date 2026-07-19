@@ -1,0 +1,14 @@
+C:\Users\DANNY G\OneDrive\Documentos\proyectoc#\SistemaAtraccionParque\bin\Debug\net10.0\SistemaAtraccionParque.exe
+C:\Users\DANNY G\OneDrive\Documentos\proyectoc#\SistemaAtraccionParque\bin\Debug\net10.0\SistemaAtraccionParque.deps.json
+C:\Users\DANNY G\OneDrive\Documentos\proyectoc#\SistemaAtraccionParque\bin\Debug\net10.0\SistemaAtraccionParque.runtimeconfig.json
+C:\Users\DANNY G\OneDrive\Documentos\proyectoc#\SistemaAtraccionParque\bin\Debug\net10.0\SistemaAtraccionParque.dll
+C:\Users\DANNY G\OneDrive\Documentos\proyectoc#\SistemaAtraccionParque\bin\Debug\net10.0\SistemaAtraccionParque.pdb
+C:\Users\DANNY G\OneDrive\Documentos\proyectoc#\SistemaAtraccionParque\obj\Debug\net10.0\SistemaAtraccionParque.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\DANNY G\OneDrive\Documentos\proyectoc#\SistemaAtraccionParque\obj\Debug\net10.0\SistemaAtraccionParque.AssemblyInfoInputs.cache
+C:\Users\DANNY G\OneDrive\Documentos\proyectoc#\SistemaAtraccionParque\obj\Debug\net10.0\SistemaAtraccionParque.AssemblyInfo.cs
+C:\Users\DANNY G\OneDrive\Documentos\proyectoc#\SistemaAtraccionParque\obj\Debug\net10.0\SistemaAtraccionParque.csproj.CoreCompileInputs.cache
+C:\Users\DANNY G\OneDrive\Documentos\proyectoc#\SistemaAtraccionParque\obj\Debug\net10.0\SistemaAtraccionParque.dll
+C:\Users\DANNY G\OneDrive\Documentos\proyectoc#\SistemaAtraccionParque\obj\Debug\net10.0\refint\SistemaAtraccionParque.dll
+C:\Users\DANNY G\OneDrive\Documentos\proyectoc#\SistemaAtraccionParque\obj\Debug\net10.0\SistemaAtraccionParque.pdb
+C:\Users\DANNY G\OneDrive\Documentos\proyectoc#\SistemaAtraccionParque\obj\Debug\net10.0\SistemaAtraccionParque.genruntimeconfig.cache
+C:\Users\DANNY G\OneDrive\Documentos\proyectoc#\SistemaAtraccionParque\obj\Debug\net10.0\ref\SistemaAtraccionParque.dll
